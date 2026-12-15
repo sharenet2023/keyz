@@ -1,0 +1,21 @@
+[
+  
+  {
+    "device_id": "20f5eb7f9de000f4",
+    "key": "112233",
+    "expirydate": "31-12-2027",
+    "Allowoffline": true
+  },
+  {
+    "device_id": "20f5eb7f9de000f4",
+    "key": "extremecracked",
+    "expirydate": "31-12-2027",
+    "Allowoffline": true
+  },
+  {
+    "device_id": "20f5eb7f9de000f4",
+    "key": "powerbeat22",
+    "expirydate": "31-12-2027",
+    "Allowoffline": true
+  }
+]
